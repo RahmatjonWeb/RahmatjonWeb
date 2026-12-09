@@ -33,19 +33,50 @@ I build web applications from responsive frontend interfaces to backend APIs, au
 ## 🧰 Tech Stack
 
 ### Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=vue,js,html,css,tailwind,pinia,vite,ts&perline=8" alt="Frontend stack" />
-</p>
+
+<table>
+  <tr>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=vue" width="48" alt="Vue.js" /><br /><sub><b>Vue.js</b></sub></td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=js" width="48" alt="JavaScript" /><br /><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=html" width="48" alt="HTML5" /><br /><sub><b>HTML5</b></sub></td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS3" /><br /><sub><b>CSS3</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=tailwind" width="48" alt="Tailwind CSS" /><br /><sub><b>Tailwind CSS</b></sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=pinia" width="48" alt="Pinia" /><br /><sub><b>Pinia</b></sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=vite" width="48" alt="Vite" /><br /><sub><b>Vite</b></sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=ts" width="48" alt="TypeScript" /><br /><sub><b>TypeScript</b></sub></td>
+  </tr>
+</table>
 
 ### Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs&perline=8" alt="Backend stack" />
-</p>
+
+<table>
+  <tr>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=nodejs" width="48" alt="Node.js" /><br /><sub><b>Node.js</b></sub></td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=express" width="48" alt="Express.js" /><br /><sub><b>Express.js</b></sub></td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=nestjs" width="48" alt="NestJS" /><br /><sub><b>NestJS</b></sub></td>
+  </tr>
+</table>
 
 ### Databases, Tools & Infrastructure
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,sequelize,git,github,linux,nginx,postman&perline=9" alt="Databases and tools" />
-</p>
+
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=postgres" width="48" alt="PostgreSQL" /><br /><sub><b>PostgreSQL</b></sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=mongodb" width="48" alt="MongoDB" /><br /><sub><b>MongoDB</b></sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=prisma" width="48" alt="Prisma" /><br /><sub><b>Prisma</b></sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=sequelize" width="48" alt="Sequelize" /><br /><sub><b>Sequelize</b></sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=postman" width="48" alt="Postman" /><br /><sub><b>Postman</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git" /><br /><sub><b>Git</b></sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub" /><br /><sub><b>GitHub</b></sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=linux" width="48" alt="Linux" /><br /><sub><b>Linux</b></sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=nginx" width="48" alt="Nginx" /><br /><sub><b>Nginx</b></sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=bash" width="48" alt="Bash" /><br /><sub><b>Bash</b></sub></td>
+  </tr>
+</table>
 
 ---
 
