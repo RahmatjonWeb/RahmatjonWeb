@@ -1,7 +1,6 @@
 <!-- Profile README for RahmatjonWeb -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:164e63,100:0e7490&height=220&section=header&text=Rahmatjon%20Matkarimov&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Vue.js%20%26%20Node.js&descAlignY=60&descSize=17" width="100%" alt="Rahmatjon Matkarimov" />
   <p>
     <a href="https://github.com/RahmatjonWeb"><img src="https://komarev.com/ghpvc/?username=RahmatjonWeb&style=for-the-badge&color=0e7490" alt="Profile views" /></a>
     <a href="https://instagram.com/rahmatjon.web"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
