@@ -1,32 +1,32 @@
 <!-- Profile README for RahmatjonWeb -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:164e63,100:0e7490&height=220&section=header&text=Rahmatjon%20Matkarimov&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Vue.js%20%26%20JavaScript&descAlignY=60&descSize=17" width="100%" alt="Rahmatjon Matkarimov" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:164e63,100:0e7490&height=220&section=header&text=Rahmatjon%20Matkarimov&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Vue.js%20%26%20Node.js&descAlignY=60&descSize=17" width="100%" alt="Rahmatjon Matkarimov" />
   <p>
     <a href="https://github.com/RahmatjonWeb"><img src="https://komarev.com/ghpvc/?username=RahmatjonWeb&style=for-the-badge&color=0e7490" alt="Profile views" /></a>
     <a href="https://instagram.com/rahmatjon.web"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
     <a href="mailto:rahmatjon974@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
-  <h3>Building practical web applications with Vue.js, JavaScript and modern web technologies.</h3>
+  <h3>Building end-to-end web applications with Vue.js, Node.js and modern web technologies.</h3>
 </div>
 
 ---
 
 ## 💫 About Me
 
-Hi! I'm **Rahmatjon Matkarimov**, a frontend-focused developer from Uzbekistan.
+Hi! I'm **Rahmatjon Matkarimov**, a full-stack developer from Uzbekistan.
 
-I specialize in building modern, responsive web interfaces with **Vue.js and JavaScript**. My full-stack experience also helps me work confidently with APIs, authentication, databases and deployment.
+I build web applications from responsive frontend interfaces to backend APIs, authentication systems and database integrations. My main frontend stack is **Vue.js**, while I also work with **Node.js** and modern backend technologies.
 
-- 🚀 Around **2 years of experience with Vue.js**.
-- 🎨 Focused on responsive, accessible and user-friendly interfaces.
-- ⚡ Working with Vue 3, Pinia, Vue Router, JavaScript and Tailwind CSS.
-- 🔧 Backend experience with Node.js, Express.js, NestJS and REST APIs.
-- 🗄️ Familiar with PostgreSQL, MongoDB, Prisma and Sequelize.
-- 🌐 Hands-on experience with Linux VPS, Nginx, domains, SSL and HTTPS.
+- 🚀 Around **2 years of experience with Vue.js** and hands-on full-stack development experience.
+- 🎨 Building responsive, accessible and user-friendly interfaces.
+- ⚡ Frontend: Vue 3, Pinia, Vue Router, JavaScript and Tailwind CSS.
+- 🔧 Backend: Node.js, Express.js, NestJS and REST APIs.
+- 🗄️ Databases and ORM: PostgreSQL, MongoDB, Prisma and Sequelize.
+- 🌐 Deployment: Linux VPS, Nginx, domains, SSL and HTTPS.
 - 📚 Interested in clean code, practical problem-solving and continuous learning.
 
-**Current focus:** Growing as a Vue.js Frontend Developer while building complete, production-oriented web applications.
+**Current focus:** Building reliable full-stack applications and improving my skills across frontend, backend and deployment.
 
 ---
 
@@ -108,17 +108,6 @@ I have practical experience deploying web applications and configuring their pro
 
 - **IT Park** — Frontend Development: Vue.js and System Design
 - **Najot Ta'lim** — Backend Development: Node.js and System Design
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RahmatjonWeb&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RahmatjonWeb&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-  <br />
-  <img width="90%" src="https://streak-stats.demolab.com?user=RahmatjonWeb&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</div>
 
 ---
 
