@@ -1,31 +1,32 @@
 <!-- Profile README for RahmatjonWeb -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:164e63,100:0e7490&height=210&section=header&text=Rahmatjon%20Matkarimov&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Vue.js%20%26%20JavaScript&descAlignY=60&descSize=17" width="100%" alt="Rahmatjon Matkarimov profile banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:164e63,100:0e7490&height=220&section=header&text=Rahmatjon%20Matkarimov&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Vue.js%20%26%20JavaScript&descAlignY=60&descSize=17" width="100%" alt="Rahmatjon Matkarimov" />
   <p>
-    <a href="https://github.com/RahmatjonWeb">
-      <img src="https://komarev.com/ghpvc/?username=RahmatjonWeb&style=for-the-badge&color=0e7490" alt="Profile views" />
-    </a>
-    <img src="https://img.shields.io/badge/Location-Uzbekistan-0e7490?style=for-the-badge" alt="Location: Uzbekistan" />
+    <a href="https://github.com/RahmatjonWeb"><img src="https://komarev.com/ghpvc/?username=RahmatjonWeb&style=for-the-badge&color=0e7490" alt="Profile views" /></a>
+    <a href="https://instagram.com/rahmatjon.web"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+    <a href="mailto:rahmatjon974@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
-  <h3>Building useful, responsive web applications with Vue.js.</h3>
+  <h3>Building practical web applications with Vue.js, JavaScript and modern web technologies.</h3>
 </div>
 
 ---
 
-## 👋 About Me
+## 💫 About Me
 
-I'm **Rahmatjon Matkarimov**, a frontend-focused developer from Uzbekistan.
+Hi! I'm **Rahmatjon Matkarimov**, a frontend-focused developer from Uzbekistan.
 
-My main focus is building modern, responsive and user-friendly web interfaces with **Vue.js and JavaScript**. I also have practical full-stack experience, which helps me understand API integration, authentication, databases and deployment.
+I specialize in building modern, responsive web interfaces with **Vue.js and JavaScript**. My full-stack experience also helps me work confidently with APIs, authentication, databases and deployment.
 
-- 💻 Around **2 years of Vue.js experience**.
-- ⚙️ Around **1 year of full-stack development experience**.
-- 🎯 Focused on **Frontend Development — Vue.js / JavaScript**.
-- 🔌 Experienced in connecting frontends to REST APIs and authentication systems.
-- 🗄️ Familiar with PostgreSQL, MongoDB and Prisma.
-- 🖥️ Hands-on experience deploying applications to Linux VPS with Nginx, domains, SSL and HTTPS.
-- 📚 Interested in clean code, software architecture and continuous learning.
+- 🚀 Around **2 years of experience with Vue.js**.
+- 🎨 Focused on responsive, accessible and user-friendly interfaces.
+- ⚡ Working with Vue 3, Pinia, Vue Router, JavaScript and Tailwind CSS.
+- 🔧 Backend experience with Node.js, Express.js, NestJS and REST APIs.
+- 🗄️ Familiar with PostgreSQL, MongoDB, Prisma and Sequelize.
+- 🌐 Hands-on experience with Linux VPS, Nginx, domains, SSL and HTTPS.
+- 📚 Interested in clean code, practical problem-solving and continuous learning.
+
+**Current focus:** Growing as a Vue.js Frontend Developer while building complete, production-oriented web applications.
 
 ---
 
@@ -33,78 +34,68 @@ My main focus is building modern, responsive and user-friendly web interfaces wi
 
 ### Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=vue,js,ts,html,css,tailwind,pinia,vite&perline=8" alt="Frontend technologies" />
+  <img src="https://skillicons.dev/icons?i=vue,js,html,css,tailwind,pinia,vite,ts&perline=8" alt="Frontend stack" />
 </p>
 
 ### Backend
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs&perline=8" alt="Backend technologies" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs&perline=8" alt="Backend stack" />
 </p>
 
-### Databases & Tools
+### Databases, Tools & Infrastructure
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,git,github,linux,nginx,bash&perline=8" alt="Databases and tools" />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,sequelize,git,github,linux,nginx,postman&perline=9" alt="Databases and tools" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛍️ SavdoPro — Business & POS System</h3>
-      <p>A business management application for sales, inventory, debts, barcode workflows and reports.</p>
-      <p><strong>Stack:</strong> Vue 3, NestJS, Prisma, PostgreSQL</p>
-      <a href="https://shop.rahmatjonmatkarimov.uz">Live application</a> ·
-      <a href="https://github.com/RahmatjonWeb/shop_frontend">Frontend</a> ·
-      <a href="https://github.com/RahmatjonWeb/shop_backend">Backend</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📱 SavdoPro Mobile</h3>
-      <p>A companion mobile application for the SavdoPro ecosystem, built for mobile workflows.</p>
-      <p><strong>Stack:</strong> React Native, Expo, TypeScript</p>
-      <a href="https://github.com/RahmatjonWeb/shop_mobile">View repository</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔐 Authentication API</h3>
-      <p>An independently developed backend project focused on authentication and API implementation.</p>
-      <p><strong>Stack:</strong> Node.js, NestJS, PostgreSQL, Sequelize, JWT</p>
-      <a href="https://github.com/RahmatjonWeb/auth">View repository</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔳 OsonQR</h3>
-      <p>A web application for creating and customizing QR codes.</p>
-      <p><strong>Stack:</strong> Vue 3, JavaScript, Vue Router, Vue I18n</p>
-      <a href="https://github.com/RahmatjonWeb/osonQR">View repository</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 WebUsta</h3>
-      <p>A web project built with a modern frontend stack, with attention to responsive layout and SEO.</p>
-      <p><strong>Stack:</strong> Nuxt 3, Tailwind CSS</p>
-      <a href="https://github.com/RahmatjonWeb/WebUsta">View repository</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📄 PDF Converter</h3>
-      <p>A web project for converting and working with PDF documents.</p>
-      <p><strong>Stack:</strong> JavaScript, web technologies</p>
-      <a href="https://github.com/RahmatjonWeb/pdf-convertor">View repository</a>
-    </td>
-  </tr>
-</table>
+### 🛍️ SavdoPro — Business & POS Ecosystem
+A business management platform focused on sales, inventory, debts, barcode workflows and reporting.
+
+- **Frontend:** Vue 3, Pinia, Vue Router, Tailwind CSS, Axios
+- **Backend:** NestJS, Prisma, PostgreSQL
+- **Mobile:** React Native, Expo
+- **Links:** [Live application](https://shop.rahmatjonmatkarimov.uz) · [Frontend](https://github.com/RahmatjonWeb/shop_frontend) · [Backend](https://github.com/RahmatjonWeb/shop_backend) · [Mobile](https://github.com/RahmatjonWeb/shop_mobile)
+
+### 🔐 Authentication API
+An independently developed backend project exploring authentication and API development.
+
+- **Stack:** NestJS, PostgreSQL, Sequelize, JWT, Swagger
+- **Repository:** [auth](https://github.com/RahmatjonWeb/auth)
+
+### 🔳 OsonQR
+A QR-code creation and customization application. Some parts of the project were developed with AI assistance.
+
+- **Stack:** Vue 3, Vue Router, Vue I18n, QR Code Styling
+- **Repository:** [osonQR](https://github.com/RahmatjonWeb/osonQR)
+
+### 🌐 WebUsta
+A responsive IT-services landing page with service sections, pricing, portfolio filtering and contact flow. Developed with AI assistance.
+
+- **Stack:** Nuxt 3, Tailwind CSS
+- **Repository:** [WebUsta](https://github.com/RahmatjonWeb/WebUsta)
+
+### 🏛️ Khiva-Soft
+A Vue 3 web application project.
+
+- **Stack:** Vue 3, Vue Router, Vite, Tailwind CSS
+- **Repository:** [Khiva-Soft](https://github.com/RahmatjonWeb/Khiva-Soft)
+
+### 📄 PDF Converter
+A web project for working with and converting PDF documents.
+
+- **Repositories:** [Frontend](https://github.com/RahmatjonWeb/pdf-convertor) · [Backend](https://github.com/RahmatjonWeb/pdf-convertor-backend)
 
 ---
 
 ## 🖥️ Deployment & Infrastructure
 
-I have practical experience taking web applications from development to a live server:
+I have practical experience deploying web applications and configuring their production environment:
 
 - Linux VPS setup and basic server administration
-- Nginx reverse proxy configuration
+- Nginx configuration and reverse proxy
 - Domain and DNS configuration
 - SSL certificates and HTTPS
 - Frontend and backend deployment
@@ -123,24 +114,16 @@ I have practical experience taking web applications from development to a live s
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RahmatjonWeb&show_icons=true&theme=tokyonight&hide_border=true" alt="Rahmatjon's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RahmatjonWeb&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RahmatjonWeb&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RahmatjonWeb&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
   <br />
   <img width="90%" src="https://streak-stats.demolab.com?user=RahmatjonWeb&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
 ---
 
-## 🤝 Connect
-
-<div align="center">
-  <a href="https://github.com/RahmatjonWeb">
-    <img src="https://img.shields.io/badge/GitHub-RahmatjonWeb-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
-  </a>
-</div>
-
 <div align="center">
   <h3>Thanks for visiting my profile!</h3>
   <p>Always learning. Always building.</p>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:164e63,100:0e7490&height=100&section=footer" width="100%" alt="Footer banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:164e63,100:0e7490&height=100&section=footer" width="100%" alt="Footer" />
 </div>
